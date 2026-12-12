@@ -3,6 +3,8 @@
 転職活動の応募先ごとに、締切と「次にやること」を管理するWebアプリです。
 React + TypeScript のポートフォリオ作品として作りました。
 
+**デモ:** https://aqua-room.github.io/job-hunt-task-manager/
+
 ## なぜ作ったか
 
 転職活動では、応募先ごとに締切も進み具合もばらばらで、
